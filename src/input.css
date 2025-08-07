@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+@theme {
+  /* --bg-b:"url('./images/hero-section.png')" ; */
+  --color-primary-100: #196c75;
+  --color-secondary-100: #173786;
+  --color-primary-50: #196c7553;
+  /* --color-primary-50:#196c75; */
+  /* --color-primary-10:#196c7553; */
+  --color-primary-0: #196c7500;
+}

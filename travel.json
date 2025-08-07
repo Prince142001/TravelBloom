@@ -1,0 +1,62 @@
+{
+  "beach_recommendations": [
+    {
+      "id": 1,
+      "category": "Beach",
+      "name": "Whitehaven Beach",
+      "city": "Whitsunday Island",
+      "country": "Australia",
+      "description": "Famous for its pristine white sand and crystal-clear waters.",
+      "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/09/9b/be/ba/caption.jpg?w=2000&h=-1&s=1"
+    },
+    {
+      "id": 2,
+      "category": "Beach",
+      "name": "Navagio Beach",
+      "city": "Zakynthos",
+      "country": "Greece",
+      "description": "Also known as Shipwreck Beach, surrounded by towering cliffs.",
+      "image": "https://afar.brightspotcdn.com/dims4/default/b21138d/2147483647/strip/true/crop/1166x800+217+0/resize/1320x906!/format/webp/quality/90/?url=https%3A%2F%2Fk3-prod-afar-media.s3.us-west-2.amazonaws.com%2Fbrightspot%2F7c%2Fc1%2F3458f3a46104610526ff57b63256%2Foriginal-36189dc62cbb43b6c409305dfcdf8e29.jpg"
+    }
+  ],
+  "temple_recommendations": [
+    {
+      "id": 3,
+      "category": "Temple",
+      "name": "Angkor Wat",
+      "city": "Siem Reap",
+      "country": "Cambodia",
+      "description": "A massive temple complex and one of the largest religious monuments in the world.",
+      "image": "https://example.com/images/angkor_wat.jpg"
+    },
+    {
+      "id": 4,
+      "category": "Temple",
+      "name": "Meenakshi Temple",
+      "city": "Madurai",
+      "country": "India",
+      "description": "A historic Hindu temple known for its stunning architecture and sculptures.",
+      "image": "https://www.sahyogmantratours.com/images/blogs/meenakshi-temple-20231009101928-1_crop.jpg"
+    }
+  ],
+  "country_recommendations": [
+    {
+      "id": 5,
+      "category": "Country",
+      "name": "Japan",
+      "city": "",
+      "country": "Japan",
+      "description": "Land of the rising sun, known for its blend of tradition and technology.",
+      "image": "https://i0.wp.com/www.touristjapan.com/wp-content/uploads/2023/04/fujiyoshida-view-scaled-e1680427764989.jpg?resize=2000%2C800&ssl=1"
+    },
+    {
+      "id": 6,
+      "category": "Country",
+      "name": "Italy",
+      "city": "",
+      "country": "Italy",
+      "description": "Famous for its rich history, art, and delicious cuisine.",
+      "image": "https://images.travelandleisureasia.com/wp-content/uploads/sites/5/2024/03/18192544/venice.jpeg"
+    }
+  ]
+}

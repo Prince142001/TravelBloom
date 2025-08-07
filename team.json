@@ -1,0 +1,25 @@
+{
+  "team": [
+    {
+      "id": 1,
+      "name": "John Doe",
+      "role": "CEO",
+      "description": "John is responsible for overall strategic direction and company growth.",
+      "image": "./src/images/office-man.png"
+    },
+    {
+      "id": 2,
+      "name": "Celina Thomas",
+      "role": "Team Lead",
+      "description": "Celina Thomas is responsible for leading the project management team.",
+      "image": "./src/images/office-man.png"
+    },
+    {
+      "id": 3,
+      "name": "Mike Tysen",
+      "role": "Delivery Head",
+      "description": "Mike Tysen is responsible for overseeing delivery and client satisfaction.",
+      "image": "./src/images/office-man.png"
+    }
+  ]
+}
